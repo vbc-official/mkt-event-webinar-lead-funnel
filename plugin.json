@@ -1,0 +1,17 @@
+{
+  "name": "mkt-event-webinar-lead-funnel",
+  "displayName": "Thiết kế phễu nội dung Hội thảo / Webinar thu hút khách hàng tiềm năng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-event-webinar-lead-funnel",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế phễu nội dung Hội thảo / Webinar thu hút khách hàng tiềm năng - Xây dựng toàn bộ phễu nội dung cho sự kiện trực tuyến (Webinar) hoặc Hội thảo trực | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-event-webinar-lead-funnel cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-event-webinar-lead-funnel"
+  ]
+}
